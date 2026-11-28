@@ -40,7 +40,7 @@ if ingredient_list:
         st.write('The search value for ', fruit,' is ', search_on, '.')
         st.subheader(f'{fruit} Nutrition Information')
 
-        smoothiefroot_response = requests.get(f"https://my.smoothiefroot.com/api/fruit/{fruit}")  
+        smoothiefroot_response = requests.get(f"https://my.smoothiefroot.com/api/fruit/{search_on}")  
         sf_df = st.dataframe(data=smoothiefroot_response.json(), use_container_width=True)
     # st.write(ingredients_string)
     
